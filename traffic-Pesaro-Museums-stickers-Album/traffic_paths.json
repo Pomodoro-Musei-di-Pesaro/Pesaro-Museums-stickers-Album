@@ -1,7 +1,19 @@
 [
   {
+    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-stickers-Album",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-stickers-Album/blob/main/.gitignore",
     "title": "/blob/main/.gitignore",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-stickers-Album/issues/1",
+    "title": "/issues/1",
     "count": 1,
     "uniques": 1
   }
