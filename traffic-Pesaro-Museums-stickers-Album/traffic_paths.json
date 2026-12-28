@@ -18,14 +18,14 @@
     "uniques": 1
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-stickers-Album/forks",
-    "title": "/forks",
+    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-stickers-Album/pulls",
+    "title": "/pulls",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-stickers-Album/pulls",
-    "title": "/pulls",
+    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-stickers-Album/tree/main",
+    "title": "/tree/main",
     "count": 1,
     "uniques": 1
   }
